@@ -166,6 +166,7 @@ generarTicket = (() => {
 })
 
 
+/*
 validarStock(producto.stock)
     .then((res) => {
         console.log(res)
@@ -185,8 +186,7 @@ validarStock(producto.stock)
     })
     .finally(() => {
         console.log("Operacion finalizada")
-    })
+    })*/
 
 
 
-//Ejercicio 5
